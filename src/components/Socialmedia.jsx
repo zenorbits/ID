@@ -32,11 +32,6 @@ const buildRows = (member) => {
       label: "EMAIL",
       href: `mailto:${member.email}`,
     },
-    member.phone && {
-      icon: <Phone className="w-6 h-6 text-neutral-200" strokeWidth={1.6} />,
-      label: "PHONE",
-      href: `tel:${member.phone.replace(/[^\d+]/g, "")}`,
-    },
     {
       icon: <Download className="w-6 h-6 text-green-400" strokeWidth={1.6} />,
       label: "SAVE TO CONTACTS",
